@@ -73,6 +73,7 @@ My leetcode solution in java
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -156,6 +157,7 @@ My leetcode solution in java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
