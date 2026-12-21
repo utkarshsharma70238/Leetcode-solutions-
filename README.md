@@ -239,4 +239,12 @@ My leetcode solution in java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0206-reverse-linked-list/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
