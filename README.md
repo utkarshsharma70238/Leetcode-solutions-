@@ -8,6 +8,7 @@ My leetcode solution in java
 | ------- | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0682-baseball-game](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0682-baseball-game/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -127,6 +128,7 @@ My leetcode solution in java
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -204,6 +206,7 @@ My leetcode solution in java
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
