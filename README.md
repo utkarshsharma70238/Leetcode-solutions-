@@ -6,6 +6,7 @@ My leetcode solution in java
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0045-jump-game-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -92,6 +93,7 @@ My leetcode solution in java
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0045-jump-game-ii/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -181,6 +183,7 @@ My leetcode solution in java
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0045-jump-game-ii/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
