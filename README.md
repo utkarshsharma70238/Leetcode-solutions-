@@ -109,6 +109,7 @@ My leetcode solution in java
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0002-add-two-numbers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -245,9 +246,11 @@ My leetcode solution in java
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0002-add-two-numbers/) | Medium |
 | [0206-reverse-linked-list](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0002-add-two-numbers/) | Medium |
 | [0206-reverse-linked-list](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
