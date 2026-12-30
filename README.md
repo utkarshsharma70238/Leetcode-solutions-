@@ -37,6 +37,7 @@ My leetcode solution in java
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0006-zigzag-conversion](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0006-zigzag-conversion/) | Medium |
 | [0844-backspace-string-compare](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/utkarshsharma70238/Leetcode-solutions-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
